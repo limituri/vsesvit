@@ -1,0 +1,42 @@
+
+
+.heroContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bg {
+    min-width: 100%;
+    min-height: 27.38rem;
+    background-image: url(./../../img/hero.svg);
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    border: 1px solid red;
+    aspect-ratio: 21 / 27.4
+}
+
+.heroContainer a {
+    display: block;
+    width: 100%;
+    height: 4rem;
+    margin-top: 1.25rem;
+
+}
+
+.learnMore {
+    display: flex;
+    padding: 1.0625rem 1.875rem;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.25rem;
+    background: #152FA1;
+    color: #FFF;
+    font-size: 1.5rem;
+    font-weight: 400;
+
+}
+
+.learnMore p {
+    margin: 0;
+}

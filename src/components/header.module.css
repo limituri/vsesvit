@@ -1,0 +1,38 @@
+header {
+    display: flex;
+    justify-content: space-around;
+}
+
+.burgerMenu {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background-color: transparent;
+    border: none;
+    margin-top: 0.75rem;
+}
+
+.burgerMenu:hover {
+    background-color: red;
+    border: 1px solid red;
+}
+
+.logoContainer a {
+    display: flex;
+    text-decoration: none;
+    color: #1F2D6A;
+    font-size: 16px;
+    margin-top: 0.75rem;
+}
+
+.logoContainer a  p {
+    margin-left: 10px;
+    margin-top: 0.72rem;
+}
+
+.logoContainer img {
+    width: 2.6875rem;
+    height: 2.6875rem;
+    aspect-ratio: 1/1;
+
+}
